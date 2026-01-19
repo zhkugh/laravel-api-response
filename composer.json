@@ -1,0 +1,61 @@
+{
+    "name": "zhkugh/laravel-api-response",
+    "description": "A pluggable Laravel package for unified REST API responses with Response Macros and exception handling",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "api",
+        "response",
+        "macro",
+        "rest",
+        "json",
+        "exception-handling",
+        "unified-response"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Zhkugh",
+            "email": "your.email@example.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^12.0",
+        "illuminate/support": "^12.0",
+        "illuminate/validation": "^12.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.24",
+        "pestphp/pest": "^4.3",
+        "pestphp/pest-plugin-laravel": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Zhkugh\\LaravelApiResponse\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Zhkugh\\LaravelApiResponse\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Zhkugh\\LaravelApiResponse\\ResponseMacroServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
